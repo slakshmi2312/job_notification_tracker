@@ -1,0 +1,54 @@
+/**
+ * KodNest Premium Build System — Design Tokens
+ * Calm, intentional, coherent. No gradients, glassmorphism, or neon.
+ */
+
+:root {
+  /* ——— Color (max 4 in use) ——— */
+  --kn-bg: #F7F6F3;
+  --kn-text: #111111;
+  --kn-accent: #8B0000;
+  --kn-success: #4a6741;
+  --kn-warning: #8b7355;
+
+  /* Semantic aliases */
+  --kn-text-muted: #444;
+  --kn-border: #ddd;
+  --kn-border-focus: #8B0000;
+
+  /* ——— Spacing scale (only these values) ——— */
+  --kn-space-1: 8px;
+  --kn-space-2: 16px;
+  --kn-space-3: 24px;
+  --kn-space-4: 40px;
+  --kn-space-5: 64px;
+
+  /* ——— Typography ——— */
+  --kn-font-serif: "Georgia", "Times New Roman", serif;
+  --kn-font-sans: "Segoe UI", system-ui, -apple-system, sans-serif;
+
+  --kn-heading-size: 2rem;
+  --kn-heading-size-sm: 1.5rem;
+  --kn-heading-line: 1.25;
+  --kn-heading-spacing: 0.02em;
+
+  --kn-body-size: 17px;
+  --kn-body-line: 1.65;
+  --kn-text-max-width: 720px;
+
+  /* ——— Layout ——— */
+  --kn-workspace-ratio: 70%;
+  --kn-panel-ratio: 30%;
+  --kn-topbar-height: 56px;
+  --kn-footer-height: 80px;
+
+  /* ——— Components ——— */
+  --kn-radius: 6px;
+  --kn-input-height: 44px;
+  --kn-btn-height: 44px;
+  --kn-border-width: 1px;
+
+  /* ——— Interaction ——— */
+  --kn-duration: 180ms;
+  --kn-ease: ease-in-out;
+}

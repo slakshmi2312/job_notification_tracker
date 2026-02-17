@@ -1,0 +1,63 @@
+/**
+ * KodNest Premium Build System — Error & Empty States
+ * Errors: explain what went wrong + how to fix. Empty: next action, never dead.
+ */
+
+/* ——— Error state ——— */
+.kn-error {
+  padding: var(--kn-space-3);
+  border: var(--kn-border-width) solid var(--kn-accent);
+  border-radius: var(--kn-radius);
+  background: var(--kn-bg);
+}
+
+.kn-error__title {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--kn-text);
+  margin: 0 0 var(--kn-space-1);
+}
+
+.kn-error__message {
+  font-size: 0.875rem;
+  color: var(--kn-text-muted);
+  line-height: 1.6;
+  margin: 0 0 var(--kn-space-2);
+}
+
+.kn-error__fix {
+  font-size: 0.875rem;
+  color: var(--kn-text);
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* ——— Empty state ——— */
+.kn-empty {
+  padding: var(--kn-space-4);
+  text-align: center;
+  border: var(--kn-border-width) solid var(--kn-border);
+  border-radius: var(--kn-radius);
+  background: var(--kn-bg);
+}
+
+.kn-empty__title {
+  font-size: 0.9375rem;
+  font-weight: 500;
+  color: var(--kn-text);
+  margin: 0 0 var(--kn-space-1);
+}
+
+.kn-empty__hint {
+  font-size: 0.875rem;
+  color: var(--kn-text-muted);
+  line-height: 1.6;
+  margin: 0 0 var(--kn-space-2);
+  max-width: var(--kn-text-max-width);
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.kn-empty__action {
+  margin-top: var(--kn-space-2);
+}

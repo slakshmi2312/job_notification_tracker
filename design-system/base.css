@@ -1,0 +1,62 @@
+/**
+ * KodNest Premium Build System — Base & Typography
+ */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 100%;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  margin: 0;
+  background: var(--kn-bg);
+  color: var(--kn-text);
+  font-family: var(--kn-font-sans);
+  font-size: var(--kn-body-size);
+  line-height: var(--kn-body-line);
+}
+
+/* Headings — serif, large, confident, generous spacing */
+h1, .kn-heading-1 {
+  font-family: var(--kn-font-serif);
+  font-size: var(--kn-heading-size);
+  line-height: var(--kn-heading-line);
+  letter-spacing: var(--kn-heading-spacing);
+  margin: 0 0 var(--kn-space-2);
+  font-weight: 600;
+}
+
+h2, .kn-heading-2 {
+  font-family: var(--kn-font-serif);
+  font-size: var(--kn-heading-size-sm);
+  line-height: var(--kn-heading-line);
+  letter-spacing: var(--kn-heading-spacing);
+  margin: 0 0 var(--kn-space-2);
+  font-weight: 600;
+}
+
+/* Body text — max width for readability */
+.kn-prose,
+.kn-context-subtext {
+  max-width: var(--kn-text-max-width);
+  line-height: 1.7;
+}
+
+.kn-context-subtext {
+  color: var(--kn-text-muted);
+  margin-top: var(--kn-space-1);
+}
+
+p {
+  margin: 0 0 var(--kn-space-2);
+}
+
+p:last-child {
+  margin-bottom: 0;
+}
